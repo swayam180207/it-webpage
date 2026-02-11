@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AutoMarket | Buy & Sell Cars</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .hero {
+      background: url("https://images.unsplash.com/photo-1549921296-3cce1b3a8c0c") center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    }
+
+    .hero h2 {
+      background: rgba(0,0,0,0.5);
+      padding: 15px 25px;
+      border-radius: 5px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .cars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .car-card {
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .car-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 15px;
+    }
+
+    .car-info h3 {
+      margin: 0 0 10px;
+    }
+
+    .price {
+      color: #27ae60;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #333;
+    }
+
+    .contact {
+      margin-top: 50px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 6px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact h2 {
+      margin-top: 0;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AutoMarket</h1>
+  <p>Find your next car today</p>
+</header>
+
+<section class="hero">
+  <h2>Buy & Sell Cars Easily</h2>
+</section>
+
+<div class="container">
+
+  <!-- SEARCH / FILTER / SORT -->
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search car name...">
+
+    <select id="priceFilter">
+      <option value="0">All Prices</option>
+      <option value="20000">Under $20,000</option>
+      <option value="30000">Under $30,000</option>
+      <option value="40000">Under $40,000</option>
+    </select>
+
+    <select id="sortPrice">
+      <option value="">Sort by price</option>
+      <option value="low">Low → High</option>
+      <option value="high">High → Low</option>
+    </select>
+  </div>
+
+
+<div class="container">
+  <h2>Available Cars</h2>
+
+  <div class="cars">
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Car">
+      <div class="car-info">
+        <h3>2020 BMW 3 Series</h3>
+        <p>Mileage: 25,000 km</p>
+        <p class="price">$28,500</p>
+        <a class="btn" href="#contact">Contact Seller</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Car">
+      <div class="car-info">
+        <h3>2019 Audi A4</h3>
+        <p>Mileage: 32,000 km</p>
+        <p class="price">$26,000</p>
+        <a class="btn" href="#contact">Contact Seller</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1542362567-b07e54358753" alt="Car">
+      <div class="car-info">
+        <h3>2021 Tesla Model 3</h3>
+        <p>Mileage: 18,000 km</p>
+        <p class="price">$35,000</p>
+        <a class="btn" href="#contact">Contact Seller</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="contact" class="contact">
+    <h2>Contact Seller</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Message"></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 AutoMarket. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

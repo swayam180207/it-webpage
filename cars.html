@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Browse Cars - CarHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Car<span>Hub</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cars.html" class="active">Browse Cars</a>
+      <a href="sell.html">Sell Car</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn" href="sell.html">Post Your Car</a>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Browse Cars</h2>
+      <p>Filter cars by brand, price, and fuel type (UI only)</p>
+    </div>
+
+<div class="filters">
+  <input id="searchInput" type="text" placeholder="Search car, city, model...">
+
+  <select id="brandFilter">
+    <option value="">Brand</option>
+    <option>Hyundai</option>
+    <option>Tata</option>
+    <option>Mahindra</option>
+    <option>Maruti</option>
+    <option>Honda</option>
+  </select>
+
+  <select id="fuelFilter">
+    <option value="">Fuel</option>
+    <option>Petrol</option>
+    <option>Diesel</option>
+    <option>CNG</option>
+    <option>Electric</option>
+  </select>
+
+  <select id="transFilter">
+    <option value="">Transmission</option>
+    <option>Manual</option>
+    <option>Automatic</option>
+  </select>
+
+  <select id="sortBy">
+    <option value="newest">Sort: Newest</option>
+    <option value="priceLow">Price: Low to High</option>
+    <option value="priceHigh">Price: High to Low</option>
+    <option value="yearNew">Year: Newest</option>
+  </select>
+</div>
+
+
+    <div class="grid" id="carsGrid">
+      <a class="card" href="car-details.html">
+        <img src="./i20-n-line-exterior-right-front-three-quarter-16.avif" alt="Car">
+        <div class="card-body">
+          <h3>Hyundai i20 (2020)</h3>
+          <p>Petrol • 28,000 km • Manual</p>
+          <div class="price">₹ 6,45,000</div>
+          <div class="tag">Ahmedabad</div>
+        </div>
+      </a>
+
+      <a class="card" href="car-details.html">
+        <img src="./images.webp" alt="Car">
+        <div class="card-body">
+          <h3>Honda City (2019)</h3>
+          <p>Petrol • 40,000 km • Automatic</p>
+          <div class="price">₹ 9,20,000</div>
+          <div class="tag">Surat</div>
+        </div>
+      </a>
+
+      <a class="card" href="car-details.html">
+        <img src="./images (1).webp" alt="Car">
+        <div class="card-body">
+          <h3>Tata Nexon (2021)</h3>
+          <p>Diesel • 22,000 km • Manual</p>
+          <div class="price">₹ 10,50,000</div>
+          <div class="tag">Vadodara</div>
+        </div>
+      </a>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 CarHub. All rights reserved.</p>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>

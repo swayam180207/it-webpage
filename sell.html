@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sell a Car - CarHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Car<span>Hub</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cars.html">Browse Cars</a>
+      <a href="sell.html" class="active">Sell Car</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn" href="cars.html">Browse Cars</a>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Sell Your Car</h2>
+      <p>Fill the form below to create a listing (UI only)</p>
+    </div>
+
+    <div class="form-card">
+      <form id="sellForm">
+      <div class="form-grid">
+    <div>
+      <label>Car Title</label>
+      <input name="title" type="text" required>
+    </div>
+
+    <div>
+      <label>Price (₹)</label>
+      <input name="price" type="number" required>
+    </div>
+
+    <div>
+      <label>Brand</label>
+      <input name="brand" type="text" required>
+    </div>
+
+    <div>
+      <label>Model</label>
+      <input name="model" type="text" required>
+    </div>
+
+    <div>
+      <label>Year</label>
+      <input name="year" type="number" required>
+    </div>
+
+    <div>
+      <label>KM Driven</label>
+      <input name="km" type="number" required>
+    </div>
+
+    <div>
+      <label>Fuel Type</label>
+      <select name="fuel" required>
+        <option value="">Select</option>
+        <option>Petrol</option>
+        <option>Diesel</option>
+        <option>CNG</option>
+        <option>Electric</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Transmission</label>
+      <select name="transmission" required>
+        <option value="">Select</option>
+        <option>Manual</option>
+        <option>Automatic</option>
+      </select>
+    </div>
+
+    <div>
+      <label>City</label>
+      <input name="city" type="text" required>
+    </div>
+
+    <div>
+      <label>Phone</label>
+      <input name="phone" type="tel" required>
+    </div>
+  </div>
+
+  <label>Description</label>
+  <textarea name="description" rows="5"></textarea>
+
+  <label>Upload Images</label>
+  <input id="images" type="file" multiple accept="image/*">
+
+  <button type="submit" class="btn full">Submit Listing</button>
+</form>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 CarHub. All rights reserved.</p>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>
